@@ -9,8 +9,8 @@ OPENSTAR- Engineering Diagnostic Suite - открытая инженерная �
 ## Запуск
 
 - **Двойной клик по .exe** — открывается web UI в браузере на `http://127.0.0.1:8765/`.
-- **`OpenStar_v0.0.4.exe dtc --mock`** — CLI чтения ошибок в режиме эмулятора.
-- **`OpenStar_v0.0.4.exe live --port COM3 --init 5baud`** — телеметрия через реальный адаптер.
+- **`OpenStar_v0.0.5.exe dtc --mock`** — CLI чтения ошибок в режиме эмулятора.
+- **`OpenStar_v0.0.5.exe live --port COM3 --init 5baud`** — телеметрия через реальный адаптер.
 
 ## Режимы инициализации
 
